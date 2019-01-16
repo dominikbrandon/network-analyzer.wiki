@@ -1,0 +1,1 @@
+goal: Pokrycie kodu testami w stopniu minimum 50%
